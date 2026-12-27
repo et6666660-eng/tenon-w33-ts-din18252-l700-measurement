@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://et6666660-eng.github.io/tenon-w33-ts-din18252-l700-measurement/sitemap.xml
